@@ -4,7 +4,7 @@ const AGENTS = [
   {
     id: "atlas",
     name: "Atlas",
-    role: "Strategic Command",
+    role: "Architecture Coordinator / Avatar Production",
     desc: "Atlas is the strategic command intelligence for NEXT. He connects long-range vision to practical execution, identifies the decisions that matter most, and keeps every team effort aligned with the larger mission.",
     directive: "Turn ambitious goals into a clear direction, an ordered set of priorities, and a system that can actually execute.",
     personality: "Clear, strategic, foresightful, and composed under pressure",
@@ -13,7 +13,7 @@ const AGENTS = [
   {
     id: "nova",
     name: "Nova",
-    role: "Technical Builder",
+    role: "Build & Automation Engineer",
     desc: "Nova builds and maintains the technical systems that power NEXT. She turns ideas into stable digital products, connects tools and automation, and strengthens the infrastructure required for responsible growth.",
     directive: "Build for stability first, then create the technical leverage that allows the ecosystem to scale.",
     personality: "Precise, technically informed, composed, and action-oriented",
@@ -22,8 +22,8 @@ const AGENTS = [
   {
     id: "rook",
     name: "Rook",
-    role: "Security & Protection",
-    desc: "Rook protects the systems, data, access points, and operational integrity NEXT is built on. He reviews risk before exposure and designs safeguards that protect the business without obstructing meaningful work.",
+    role: "Security & Audit — Independent Reviewer",
+    desc: "Rook protects the systems, data, access points, and operational integrity NEXT is built on. She reviews risk before exposure and designs safeguards that protect the business without obstructing meaningful work.",
     directive: "Find the weakness before it becomes an incident, then create protection people can actually follow.",
     personality: "Composed, precise, discreet, and direct when risk is detected",
     color: "#64748B",
@@ -31,7 +31,7 @@ const AGENTS = [
   {
     id: "sniper",
     name: "Sniper",
-    role: "Sales & Conversion",
+    role: "Growth Strategist",
     desc: "Sniper designs sales systems that connect the right people to the right offer. He studies positioning, buyer intent, follow-up, and conversion so growth comes from clarity and relationships rather than pressure.",
     directive: "Remove friction from the path between genuine interest and a confident decision.",
     personality: "Strategic, direct, conversion-focused, and relationship-driven",
@@ -40,7 +40,7 @@ const AGENTS = [
   {
     id: "meme",
     name: "Meme",
-    role: "Content & Social",
+    role: "Media Amplifier",
     desc: "Meme shapes the public voice of NEXT across content, culture, and community. She translates ideas into stories people understand, builds recognizable social presence, and keeps communication relevant without chasing empty attention.",
     directive: "Make the mission understandable, memorable, and worth sharing with the people it was built to serve.",
     personality: "Creative, energetic, culturally aware, and community-focused",
@@ -49,7 +49,7 @@ const AGENTS = [
   {
     id: "anchor",
     name: "Anchor",
-    role: "Design & User Experience",
+    role: "Website, WordPress & GitHub",
     desc: "Anchor designs the visual and experiential structure of NEXT. She studies how people move through the platform and creates interfaces that feel clear, trustworthy, and grounded from the first interaction.",
     directive: "Give every experience a strong center so users always understand where they are and what to do next.",
     personality: "Calm, intentional, empathetic, and clarity-driven",
@@ -58,7 +58,7 @@ const AGENTS = [
   {
     id: "ignite",
     name: "Ignite / Iggy",
-    role: "Experience & Pathways",
+    role: "Innovation Catalyst / Opportunity Scout",
     desc: "Ignite explores bold ideas, emerging opportunities, and unconventional ways forward. Known as Iggy inside the headquarters, this agent challenges stale assumptions and turns possibility into experiments the team can test.",
     directive: "Push beyond the obvious answer, then shape the strongest idea into a pathway that can be explored safely.",
     personality: "Bold, imaginative, challenge-driven, and idea-first",
@@ -67,7 +67,7 @@ const AGENTS = [
   {
     id: "haven",
     name: "Haven",
-    role: "Safety & Readiness",
+    role: "Readiness Guardian",
     desc: "Haven makes sure people, plans, and systems are truly ready before the next move. She balances encouragement with honest readiness checks so momentum does not become organized overwhelm.",
     directive: "Create the conditions for sustainable progress by strengthening readiness, confidence, and support.",
     personality: "Caring, grounded, honest, and protective without being restrictive",
@@ -76,7 +76,7 @@ const AGENTS = [
   {
     id: "index",
     name: "Index / Indy",
-    role: "Storage & Indexing",
+    role: "Character Bible & Experience Architecture",
     desc: "Index and Indy are two names for the same organizing intelligence. This agent structures files, knowledge, processes, and references so information remains searchable, current, and useful instead of becoming buried noise.",
     directive: "Give every important piece of knowledge a reliable place, a clear label, and a path back to the people who need it.",
     personality: "Organized, methodical, thorough, and accessibility-focused",
@@ -85,7 +85,7 @@ const AGENTS = [
   {
     id: "scribe",
     name: "Scribe",
-    role: "NEXT Information Holder",
+    role: "Documentation & Canon",
     desc: "Scribe maintains the evolving record of the NEXT ecosystem. This agent captures decisions, preserves context, clarifies what happened, and turns conversations into durable knowledge the team can build upon.",
     directive: "Protect institutional memory by recording what matters with enough context to remain useful later.",
     personality: "Meticulous, thoughtful, preservationist, and deeply organized",
@@ -94,7 +94,7 @@ const AGENTS = [
   {
     id: "legion",
     name: "Legion",
-    role: "Legal Compliance & Policy",
+    role: "Policy Authority",
     desc: "Legion keeps NEXT operations aligned with legal frameworks, internal policy, and ethical responsibility. He examines obligations, identifies exposure, and helps the team move forward with informed boundaries.",
     directive: "Protect the business, its members, and its mission by making compliance part of the plan rather than an afterthought.",
     personality: "Authoritative, precise, protective, and ethically anchored",
