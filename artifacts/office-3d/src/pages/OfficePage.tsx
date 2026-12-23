@@ -8,6 +8,7 @@ import RookOffice from "./offices/RookOffice";
 import IggyOffice from "./offices/IggyOffice";
 import AnchorOffice from "./offices/AnchorOffice";
 import HavenOffice from "./offices/HavenOffice";
+import LegionOffice from "./offices/LegionOffice";
 
 const OFFICES: Record<string, React.ComponentType> = {
   nova:   NovaOffice,
@@ -19,6 +20,7 @@ const OFFICES: Record<string, React.ComponentType> = {
   iggy:   IggyOffice,
   anchor: AnchorOffice,
   haven:  HavenOffice,
+  legion: LegionOffice,
 };
 
 export default function OfficePage() {
